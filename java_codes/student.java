@@ -17,7 +17,6 @@ public class student {
         System.out.println("My name is " + this.name);
     }
 
-}
 
     public static void main(String[] args) {
         student s1 = new student();
@@ -27,3 +26,4 @@ public class student {
         s1.introduceSelf();
     }
 }
+
